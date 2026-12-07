@@ -4,7 +4,7 @@
   "workspaces": {
     "": {
       "devDependencies": {
-        "mint": "^4.3.97",
+        "mint": "^4.3.137",
       },
     },
   },
@@ -107,9 +107,9 @@
 
     "@img/sharp-win32-x64": ["@img/sharp-win32-x64@0.33.5", "", { "os": "win32", "cpu": "x64" }, "sha512-MpY/o8/8kj+EcnxwvrP4aTJSWw/aZ7JIGR4aBeZkZw5B7/Jn+tY9/VNwtcoGmdT7GfggGIU4kygOMSbYnOrAbg=="],
 
-    "@mintlify/cli": ["@mintlify/cli@4.1.97", "", { "dependencies": { "sharp": "0.33.5" }, "optionalDependencies": { "@mintlify/package-builder": "0.0.204", "@parcel/watcher": "2.5.1", "fsevents": "2.3.3", "keytar": "7.9.0" }, "bin": { "mint": "dist/index.js", "mintlify": "dist/index.js" } }, "sha512-f4Mos8kvFyALFN14g2QbN+ocjQG0emKUmVOO0IMe29rjv47anXXDMgY+N4oYbSUgURrBo28kAqTpe1p8EEtm4Q=="],
+    "@mintlify/cli": ["@mintlify/cli@4.1.137", "", { "dependencies": { "sharp": "0.33.5" }, "optionalDependencies": { "@mintlify/package-builder": "0.0.232", "@parcel/watcher": "2.5.1", "fsevents": "2.3.3", "keytar": "7.9.0" }, "bin": { "mint": "dist/index.js", "mintlify": "dist/index.js" } }, "sha512-ECosH9abBXT10tpFwOtIBx0rCJeaCm8FEggGOm0NtGPACQADDVSujn8dpOQEwm0UVxpJiudmXaGZiSnh6MPOLw=="],
 
-    "@mintlify/package-builder": ["@mintlify/package-builder@0.0.204", "", { "dependencies": { "entities": "7.0.1", "esbuild": "0.25.12", "js-yaml": "4.3.1", "semver": "7.7.4" }, "bin": { "mint-package-builder": "dist/cli.js" } }, "sha512-dV9e2XkQUVLG0Z0KNVGC/SZAKyfcRgBA3n9ydhEuHW2J1KIqshtyMxhQt7YAcxTgZoRGp5iNX3PapAPPlfL/qg=="],
+    "@mintlify/package-builder": ["@mintlify/package-builder@0.0.232", "", { "dependencies": { "entities": "7.0.1", "esbuild": "0.25.12", "js-yaml": "4.3.1", "semver": "7.7.4" }, "bin": { "mint-package-builder": "dist/cli.js" } }, "sha512-H8RmuS4eKDrp5jvVBHSLnGTdcw4tlMwe6IKG60RUgtFWlxQjTTpNYHq9suhg3jnwZ6YbKmfexflDg9aENgsYDQ=="],
 
     "@parcel/watcher": ["@parcel/watcher@2.5.1", "", { "dependencies": { "detect-libc": "^1.0.3", "is-glob": "^4.0.3", "micromatch": "^4.0.5", "node-addon-api": "^7.0.0" }, "optionalDependencies": { "@parcel/watcher-android-arm64": "2.5.1", "@parcel/watcher-darwin-arm64": "2.5.1", "@parcel/watcher-darwin-x64": "2.5.1", "@parcel/watcher-freebsd-x64": "2.5.1", "@parcel/watcher-linux-arm-glibc": "2.5.1", "@parcel/watcher-linux-arm-musl": "2.5.1", "@parcel/watcher-linux-arm64-glibc": "2.5.1", "@parcel/watcher-linux-arm64-musl": "2.5.1", "@parcel/watcher-linux-x64-glibc": "2.5.1", "@parcel/watcher-linux-x64-musl": "2.5.1", "@parcel/watcher-win32-arm64": "2.5.1", "@parcel/watcher-win32-ia32": "2.5.1", "@parcel/watcher-win32-x64": "2.5.1" } }, "sha512-dfUnCxiN9H4ap84DvD2ubjw+3vUNpstxa0TneY/Paat8a3R4uQZDLSvWjmznAY/DoahqTHl9V46HF/Zs3F29pg=="],
 
@@ -205,7 +205,7 @@
 
     "minimist": ["minimist@1.2.8", "", {}, "sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA=="],
 
-    "mint": ["mint@4.3.97", "", { "dependencies": { "@mintlify/cli": "4.1.97" }, "bin": { "mint": "index.js" } }, "sha512-nX3hJC30GTG2Qa2F6FyOx6PGjsEWAhkiCnBM6Hiv+5/GmEdxpTO66GMootxoC7BTSjN33arltek0UtMQLQcpJg=="],
+    "mint": ["mint@4.3.137", "", { "dependencies": { "@mintlify/cli": "4.1.137" }, "bin": { "mint": "index.js" } }, "sha512-hXjWIetoonZpLRzP6r5Ur8VCzRjrJsayxlRH+/4Jwwg5yOv7+2ZPBzYkEQrEZ1IAWy3r2KBvgyxtVXsYUVn6Ig=="],
 
     "mkdirp-classic": ["mkdirp-classic@0.5.3", "", {}, "sha512-gKLcREMhtuZRwRAfqP3RFW+TK4JqApVBtOIftVgjuABpAtpxhPGaDcfvbhNvD0B8iD1oUr/txX35NjcaY6Ns/A=="],
 

@@ -7,7 +7,7 @@
     "lint": "mint validate && mint broken-links"
   },
   "devDependencies": {
-    "mint": "^4.3.97"
+    "mint": "^4.3.137"
   },
   "overrides": {
     "form-data": "^4.0.6",
